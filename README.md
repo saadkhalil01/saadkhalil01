@@ -32,14 +32,14 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/7c/ee/cd7ceea2-cc7f-99c6-fcce-3f032f13ddc7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg" width="96" alt="MyndSpark icon" />
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/7c/ee/cd7ceea2-cc7f-99c6-fcce-3f032f13ddc7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512ia.png" width="96" alt="MyndSpark icon" />
       <h3>MyndSpark</h3>
       <p>Self-reflection and productivity: mood tracking, gratitude journal and goals.</p>
       <a href="https://apps.apple.com/us/app/myndspark/id6739531918"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="MyndSpark on the App Store" /></a>
-      <a href="https://play.google.com/store/apps/details?id=com.myndspark"><img src="https://img.shields.io/badge/Google_Play-1D4ED8?style=for-the-badge&logo=googleplay&logoColor=white" alt="MyndSpark on Google Play" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.myndspark"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwZDJmZiIgZD0iTTMgMnYyMGwxMC0xMHoiLz48cGF0aCBmaWxsPSIjMDBlNjc2IiBkPSJNMyAybDE0IDgtNCAyeiIvPjxwYXRoIGZpbGw9IiNmZjNkNDciIGQ9Ik0zIDIybDE0LTgtNC0yeiIvPjxwYXRoIGZpbGw9IiNmZmM5MDAiIGQ9Ik0xNyAxMGw0IDItNCAyLTQtMnoiLz48L3N2Zz4%3D" alt="MyndSpark on Google Play" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/6e/6b/546e6ba0-946f-fa8d-547b-f16b43306708/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg" width="96" alt="LoyalAI icon" />
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/6e/6b/546e6ba0-946f-fa8d-547b-f16b43306708/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512ia.png" width="96" alt="LoyalAI icon" />
       <h3>LoyalAI</h3>
       <p>AI relationship tracker that helps couples reflect and talk honestly.</p>
       <a href="https://apps.apple.com/us/app/loyalai-relationship-tracker/id6747716993"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="LoyalAI on the App Store" /></a>
@@ -47,16 +47,16 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/c7/40/93c7407d-2662-6021-aa46-87045bdc6808/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" width="96" alt="FanGenie icon" />
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/c7/40/93c7407d-2662-6021-aa46-87045bdc6808/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512ia.png" width="96" alt="FanGenie icon" />
       <h3>FanGenie</h3>
       <p>Concert ticket booking: buy tickets and reserve your seat.</p>
       <a href="https://apps.apple.com/us/app/fangenie/id6751832502"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="FanGenie on the App Store" /></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://play-lh.googleusercontent.com/SwGTnUYPa_BVMLX4fcZX1gwsooM2Vzu5HgkehqtAJcq53vFuFgQXKH6RDtYCD4PU6FsREm6sbQlIue6_wbdKlA" width="96" alt="Bobble icon" />
+      <img src="https://play-lh.googleusercontent.com/SwGTnUYPa_BVMLX4fcZX1gwsooM2Vzu5HgkehqtAJcq53vFuFgQXKH6RDtYCD4PU6FsREm6sbQlIue6_wbdKlA=s192-br44" width="96" alt="Bobble icon" />
       <h3>Bobble</h3>
       <p>Available for Android.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.bobble.au"><img src="https://img.shields.io/badge/Google_Play-1D4ED8?style=for-the-badge&logo=googleplay&logoColor=white" alt="Bobble on Google Play" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.bobble.au"><img src="https://img.shields.io/badge/Google_Play-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwZDJmZiIgZD0iTTMgMnYyMGwxMC0xMHoiLz48cGF0aCBmaWxsPSIjMDBlNjc2IiBkPSJNMyAybDE0IDgtNCAyeiIvPjxwYXRoIGZpbGw9IiNmZjNkNDciIGQ9Ik0zIDIybDE0LTgtNC0yeiIvPjxwYXRoIGZpbGw9IiNmZmM5MDAiIGQ9Ik0xNyAxMGw0IDItNCAyLTQtMnoiLz48L3N2Zz4%3D" alt="Bobble on Google Play" /></a>
     </td>
   </tr>
 </table>
